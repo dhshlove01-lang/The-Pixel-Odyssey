@@ -34,3 +34,4 @@
 - 고친 내역은 `HANDOFF.md` "작업 기록" 맨 위에 적는다(무엇을·왜·어디(함수/블록)·검증).
 - 작업이 끝날 때마다 커밋하고 GitHub 에 푸시한다. 다른 Claude 가 이어서 작업한다.
 - 로고 디자인 스킬 `.claude/skills/logo-design` (2026-11-27 사용자 요청 — 어느 기기·클라우드 세션에서도 바로 쓰게). 출처 github.com/kaankiziltug/logo-design-skill (MIT, `SOURCE_COMMIT` 에 커밋), 그대로 복사한 것이라 고치지 않는다. 업데이트는 새로 받아 폴더째 바꾼다.
+- **`outissey/` 폴더 = 새 게임(OUTISSEY, 저장소 `dhshlove01-lang/dotyssey`)의 웹 시연판 빌드** (2026-12-08 사용자 결정: 이 저장소 폴더에 올림). 손으로 고치지 않는다 — dotyssey 의 `tools/publish_web.sh` 가 통째로 덮어쓴다. 정식·test 게임과 무관하고 `deploy.py` 도 건드리지 않는다.
